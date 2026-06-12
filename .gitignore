@@ -1,0 +1,27 @@
+# Large model files (download separately)
+model/*.gguf
+model/8gb/*.gguf
+
+# Python venvs
+venv_*/
+__pycache__/
+*.pyc
+
+# Training output (large JSONL files)
+training_pipeline/output/lora_adapter/
+training_pipeline/output/trained_model/
+training_pipeline/output/checkpoints/
+training_pipeline/output/*.jsonl
+training_pipeline/output/*.txt
+
+# ROCm/HIP artifacts
+*.hipfb
+*.amd
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Temp files
+*.log
+*.tmp
